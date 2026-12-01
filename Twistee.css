@@ -1,6 +1,9 @@
 /* =========================================
    1. FONTS, BACKGROUND & RAIN ANIMATION
    ========================================= */
+/* =========================================
+   1. FONTS, BACKGROUND & RAIN ANIMATION
+   ========================================= */
 body {
     position: relative;
     background-color: #0d0912 !important;
@@ -15,41 +18,52 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Animated rain overlay behind content */
+/* More natural, varied rain streaks */
 body::before {
     content: "";
     position: fixed;
-    inset: 0;
+    inset: -15%;
     pointer-events: none;
     z-index: 0;
-    opacity: 0.45;
+    opacity: 0.34;
+    transform: rotate(14deg);
     background-image:
-        repeating-linear-gradient(
-            105deg,
-            rgba(255, 255, 255, 0) 0px,
-            rgba(255, 255, 255, 0) 14px,
-            rgba(235, 240, 255, 0.35) 15px,
-            rgba(255, 255, 255, 0) 16px
-        ),
-        repeating-linear-gradient(
-            105deg,
-            rgba(255, 255, 255, 0) 0px,
-            rgba(255, 255, 255, 0) 26px,
-            rgba(255, 133, 192, 0.25) 27px,
-            rgba(255, 255, 255, 0) 28px
-        );
-    background-size: 240px 240px, 360px 360px;
-    animation: liodenRain 0.55s linear infinite;
+        /* Layer 1: fine, shorter drops */
+        linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(225, 232, 255, 0.28) 55%, rgba(255, 255, 255, 0) 100%),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0) 15%, rgba(244, 162, 209, 0.18) 65%, rgba(255, 255, 255, 0) 100%),
+        /* Layer 2: slightly longer medium streaks */
+        linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(235, 240, 255, 0.22) 50%, rgba(255, 255, 255, 0) 100%),
+        /* Layer 3: faint distant mist streaks */
+        linear-gradient(to bottom, rgba(255, 255, 255, 0) 20%, rgba(210, 195, 245, 0.16) 70%, rgba(255, 255, 255, 0) 100%);
+    background-size:
+        2px 34px,
+        2px 46px,
+        1.5px 58px,
+        1px 28px;
+    background-position:
+        20px 10px,
+        95px 70px,
+        160px 30px,
+        230px 110px;
+    background-repeat: repeat;
+    animation: liodenRainNatural 0.42s linear infinite;
 }
 
-@keyframes liodenRain {
+@keyframes liodenRainNatural {
     0% {
-        background-position: 0px 0px, 0px 0px;
+        background-position:
+            20px 0px,
+            95px 40px,
+            160px 15px,
+            230px 80px;
     }
     100% {
-        background-position: -85px 240px, -125px 360px;
+        background-position:
+            20px 240px,
+            95px 310px,
+            160px 360px,
+            230px 210px;
     }
-}
 
 /* Keep Lioden layout above the rain layer */
 .container.main,
@@ -61,6 +75,8 @@ body::before {
 .navbar {
     position: relative;
     z-index: 1;
+}
+
 }
 
 /* =========================================
