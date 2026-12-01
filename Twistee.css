@@ -227,3 +227,33 @@ input[type="button"]:hover, input[type="submit"]:hover, button:hover, .button:ho
     background: #ff85c0;
     color: #0d0912;
 }
+
+/* Remove unwanted light/default borders around main containers & columns */
+.container.main,
+.container.main > .row,
+.container.main > .row > div,
+.col-md-9,
+.col-md-3 {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Keep only the single clean purple border on your main box */
+.container.main {
+    background: rgba(18, 11, 28, 0.88) !important;
+    border: 1px solid #8a4fff !important;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(138, 79, 255, 0.35) !important;
+}
+
+/* Remove double borders inside nested wells/boxes/panels */
+.box .box,
+.well .well,
+.panel .panel,
+.box .well,
+.well .box {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
