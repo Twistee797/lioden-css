@@ -546,3 +546,29 @@ footer img[src*="human" i],
 footer .human-made {
     display: none !important;
 }
+
+/* View Breeding Requests */
+a[href*="stud_requests.php"] {
+    background: rgba(45, 20, 65, 0.85) !important;
+    color: #D6B4FF !important;
+    border: 1px solid #BFA0F5 !important;
+}
+
+a[href*="stud_requests.php"]:hover {
+    background: rgba(100, 55, 140, 0.9) !important;
+    color: #F0DFFF !important;
+}
+
+/* View Breeding Requests + Account Settings */
+a[href*="stud_requests.php"],
+a[href*="account-settings.php"] {
+    background: rgba(45, 20, 65, 0.85) !important;
+    color: #D6B4FF !important;
+    border: 1px solid #BFA0F5 !important;
+}
+
+a[href*="stud_requests.php"]:hover,
+a[href*="account-settings.php"]:hover {
+    background: rgba(100, 55, 140, 0.9) !important;
+    color: #F0DFFF !important;
+}
