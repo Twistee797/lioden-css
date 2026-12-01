@@ -629,15 +629,41 @@ footer a:has(img[src*="human" i]) {
    TWISTEE'S CUSTOM INFORMATION BOXES
    ========================================= */
 
+
 .twistee-info-layout {
-    width: 100%;
-    max-width: 900px;
-    margin: 25px auto;
-    padding: 10px;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-    box-sizing: border-box;
+    width: 100% !important;
+    max-width: 900px !important;
+    margin: 25px auto !important;
+    padding: 10px !important;
+
+    display: flex !important;
+    flex-wrap: wrap !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    gap: 14px !important;
+
+    box-sizing: border-box !important;
+}
+
+.twistee-info-box {
+    flex: 1 1 calc(50% - 14px) !important;
+    width: auto !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    float: none !important;
+    box-sizing: border-box !important;
+}
+
+.twistee-info-feature {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+}
+
+@media (max-width: 600px) {
+    .twistee-info-box {
+        flex: 0 0 100% !important;
+    }
 }
 
 .twistee-info-box {
