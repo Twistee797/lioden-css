@@ -572,3 +572,16 @@ a[href*="account-settings.php"]:hover {
     background: rgba(100, 55, 140, 0.9) !important;
     color: #F0DFFF !important;
 }
+
+/* FINAL FIX - BREEDING REQUESTS & ACCOUNT SETTINGS */
+
+a[href="/stud_requests.php"],
+a[href="/account-settings.php"],
+a[href*="stud_requests.php"],
+a[href*="account-settings.php"] {
+    background: rgba(54, 24, 92, 0.85) !important;
+    background-color: rgba(54, 24, 92, 0.85) !important;
+    border: 1px solid #BFA0F5 !important;
+    color: #D6B4FF !important;
+    box-shadow: none !important;
+}
