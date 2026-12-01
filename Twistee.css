@@ -507,3 +507,42 @@ a[href*="attack"]:hover {
     background: rgba(138, 79, 255, 0.75) !important;
     color: #F0DFFF !important;
 }
+
+
+/* =========================================
+   14. FINAL BUTTON FIXES & REMOVE HUMAN MADE
+   ========================================= */
+
+/* Breeding requests and account settings */
+a[href*="breed"],
+a[href*="account"],
+a.btn-success,
+.btn-success {
+    background: rgba(54, 24, 92, 0.75) !important;
+    background-color: rgba(54, 24, 92, 0.75) !important;
+    background-image: none !important;
+    border: 1px solid #BFA0F5 !important;
+    color: #D6B4FF !important;
+    box-shadow: none !important;
+}
+
+/* Remove grey backgrounds inside these buttons */
+a[href*="breed"] *,
+a[href*="account"] * {
+    background-color: transparent !important;
+    color: #D6B4FF !important;
+}
+
+/* Human Made sticker and its link */
+#footer a[href*="humanmade"],
+footer a[href*="humanmade"],
+#footer a[href*="human-made"],
+footer a[href*="human-made"],
+#footer img[alt*="human" i],
+footer img[alt*="human" i],
+#footer img[src*="human" i],
+footer img[src*="human" i],
+#footer .human-made,
+footer .human-made {
+    display: none !important;
+}
