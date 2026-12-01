@@ -601,3 +601,18 @@ a[href*="account-settings.php"] * {
     background-color: transparent !important;
     color: #D6B4FF !important;
 }
+
+/* Account Settings - parent container fix */
+li:has(a[href*="account-settings.php"]),
+div:has(a[href*="account-settings.php"]) {
+    background: rgba(54, 24, 92, 0.85) !important;
+    background-color: rgba(54, 24, 92, 0.85) !important;
+    border-color: #BFA0F5 !important;
+}
+
+a[href*="account-settings.php"] {
+    background: rgba(54, 24, 92, 0.85) !important;
+    background-color: rgba(54, 24, 92, 0.85) !important;
+    color: #D6B4FF !important;
+}
+
