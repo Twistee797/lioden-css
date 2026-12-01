@@ -1,6 +1,8 @@
+
 /* =========================================
    1. FONTS, BACKGROUND & ANIMATED RAIN
    ========================================= */
+
 body {
     position: relative;
     background-color: #0d0912 !important;
@@ -11,7 +13,7 @@ body {
     background-repeat: no-repeat !important;
     background-size: cover !important;
     background-attachment: scroll !important;
-    color: #ff85c0 !important;
+    color: #D6B4FF !important;
     font-family: Arial, sans-serif;
 }
 
@@ -53,9 +55,12 @@ footer {
     z-index: 1;
 }
 
+
 /* =========================================
-   2. ALL BOXES, CARDS, TABLES & SIDEBARS (TRANSPARENT PURPLE)
+   2. ALL BOXES, CARDS, TABLES & SIDEBARS
+   TRANSPARENT PURPLE
    ========================================= */
+
 .container.main,
 .main,
 .box,
@@ -92,8 +97,8 @@ th[style*="background"],
 span[style*="background"] {
     background: rgba(54, 24, 92, 0.52) !important;
     background-color: rgba(54, 24, 92, 0.52) !important;
-    border-color: rgba(255, 133, 192, 0.45) !important;
-    color: #ff85c0 !important;
+    border-color: rgba(190, 150, 255, 0.5) !important;
+    color: #D6B4FF !important;
     box-shadow: none !important;
 }
 
@@ -104,21 +109,23 @@ span[style*="background"] {
     background-color: transparent !important;
 }
 
+
 /* =========================================
    3. TOPBAR, NAVBAR & BUTTONS
    ========================================= */
+
 .topbar {
     background: rgba(26, 10, 46, 0.78) !important;
     background-color: rgba(26, 10, 46, 0.78) !important;
     border: none !important;
-    border-bottom: 1px solid #ff85c0 !important;
-    color: #ff85c0 !important;
+    border-bottom: 1px solid #BFA0F5 !important;
+    color: #D6B4FF !important;
 }
 
 .navbar {
     background: rgba(54, 24, 92, 0.65) !important;
     background-color: rgba(54, 24, 92, 0.65) !important;
-    border: 1px solid #ff85c0 !important;
+    border: 1px solid #BFA0F5 !important;
     border-radius: 8px;
 }
 
@@ -131,8 +138,8 @@ input[type="button"],
 input[type="submit"] {
     background: rgba(74, 32, 122, 0.58) !important;
     background-color: rgba(74, 32, 122, 0.58) !important;
-    border: 1px solid #ff85c0 !important;
-    color: #ff9ed0 !important;
+    border: 1px solid #BFA0F5 !important;
+    color: #D6B4FF !important;
     box-shadow: none !important;
 }
 
@@ -143,14 +150,16 @@ a.btn:hover,
 button:hover,
 input[type="button"]:hover,
 input[type="submit"]:hover {
-    background: rgba(255, 133, 192, 0.75) !important;
-    background-color: rgba(255, 133, 192, 0.75) !important;
-    color: #1a0926 !important;
+    background: rgba(190, 150, 255, 0.75) !important;
+    background-color: rgba(190, 150, 255, 0.75) !important;
+    color: #1A092E !important;
 }
 
+
 /* =========================================
-   4. CAVE LINKS (Custom Images + Purple Tinge)
+   4. CAVE LINKS (CUSTOM IMAGES)
    ========================================= */
+
 .cave-grid:nth-child(1) a {
     display: block;
     width: 100%;
@@ -160,7 +169,7 @@ input[type="submit"]:hover {
     background-size: cover !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
-    border: 1px solid #ff85c0 !important;
+    border: 1px solid #BFA0F5 !important;
     border-radius: 8px;
     color: transparent !important;
     font-size: 0 !important;
@@ -175,7 +184,7 @@ input[type="submit"]:hover {
     background-size: cover !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
-    border: 1px solid #ff85c0 !important;
+    border: 1px solid #BFA0F5 !important;
     border-radius: 8px;
     color: transparent !important;
     font-size: 0 !important;
@@ -190,7 +199,7 @@ input[type="submit"]:hover {
     background-size: cover !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
-    border: 1px solid #ff85c0 !important;
+    border: 1px solid #BFA0F5 !important;
     border-radius: 8px;
     color: transparent !important;
     font-size: 0 !important;
@@ -205,7 +214,7 @@ input[type="submit"]:hover {
     background-size: cover !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
-    border: 1px solid #ff85c0 !important;
+    border: 1px solid #BFA0F5 !important;
     border-radius: 8px;
     color: transparent !important;
     font-size: 0 !important;
@@ -215,13 +224,15 @@ input[type="submit"]:hover {
 .cave-grid:nth-child(5) a,
 .cave-grid:nth-child(6) a {
     filter: hue-rotate(260deg) saturate(1.5) brightness(0.9);
-    border: 1px solid #ff85c0 !important;
+    border: 1px solid #BFA0F5 !important;
     border-radius: 8px;
 }
 
+
 /* =========================================
-   5. COMMENTS & CHAT BOX (Custom Background Image)
+   5. COMMENTS & CHAT BOX
    ========================================= */
+
 .comment,
 .comment-box,
 .box .well {
@@ -231,8 +242,8 @@ input[type="submit"]:hover {
     background-color: transparent !important;
     background-size: cover !important;
     background-position: center !important;
-    border: 1px solid #ff85c0 !important;
-    color: #ff9ed0 !important;
+    border: 1px solid #BFA0F5 !important;
+    color: #D6B4FF !important;
 }
 
 #chatbox,
@@ -244,7 +255,7 @@ input[type="submit"]:hover {
     background-color: transparent !important;
     background-size: cover !important;
     background-position: center !important;
-    color: #ff9ed0 !important;
+    color: #D6B4FF !important;
 }
 
 .s-chat-message:nth-child(even),
@@ -252,13 +263,15 @@ input[type="submit"]:hover {
     background-color: transparent !important;
 }
 
+
 /* =========================================
-   6. PROGRESS BARS (Purple + Sparkles)
+   6. PROGRESS BARS (PURPLE + SPARKLES)
    ========================================= */
+
 .progress {
     background: rgba(34, 14, 58, 0.65) !important;
     background-color: rgba(34, 14, 58, 0.65) !important;
-    border: 1px solid #ff85c0 !important;
+    border: 1px solid #BFA0F5 !important;
 }
 
 .progress-bar {
@@ -270,13 +283,16 @@ input[type="submit"]:hover {
         rgba(255, 255, 255, 0.22) 5px,
         rgba(255, 255, 255, 0.22) 7px
     ) !important;
-    color: #ffb8dc !important;
+    color: #F0DFFF !important;
     font-weight: bold;
 }
 
+
 /* =========================================
-   7. PINK FONT ACROSS TEXT, HEADINGS & LINKS
+   7. LAVENDER FONT ACROSS TEXT & LINKS
    ========================================= */
+
+body,
 p,
 span,
 div,
@@ -292,17 +308,19 @@ a,
 a:link,
 a:visited,
 .navbar li a {
-    color: #ff85c0 !important;
+    color: #D6B4FF !important;
 }
 
 a:hover,
 .navbar li a:hover {
-    color: #ffd1e8 !important;
+    color: #F0DFFF !important;
 }
 
+
 /* =========================================
-   8. FANCY FOOTER (NO HUMAN MADE BADGE)
+   8. FANCY FOOTER
    ========================================= */
+
 #footer,
 footer {
     margin-top: 30px;
@@ -312,9 +330,9 @@ footer {
         url('https://i.ibb.co/JRrGcKsC/IMG-7634.jpg') !important;
     background-position: bottom !important;
     background-size: cover !important;
-    border-top: 2px solid #ff85c0 !important;
+    border-top: 2px solid #BFA0F5 !important;
     border-radius: 15px 15px 0 0;
-    color: #ff85c0 !important;
+    color: #D6B4FF !important;
     text-align: center;
     font-family: 'Times New Roman', serif;
     font-size: 1.1em;
@@ -329,9 +347,11 @@ footer .human-made {
     display: none !important;
 }
 
+
 /* =========================================
-   9. DYNASTY & BOOK CARDS (TRANSPARENT PURPLE)
+   9. DYNASTY & BOOK CARDS
    ========================================= */
+
 .dynasty-box,
 .dynasty-box > div,
 .dynasty-box > a,
@@ -341,8 +361,79 @@ footer .human-made {
 .feature-box > div,
 [class*="dynasty"],
 [class*="beetle-book"] {
-    background: rgba(54, 24, 92, 0.52) !important;
-    background-color: rgba(54, 24, 92, 0.52) !important;
-    border-color: rgba(255, 133, 192, 0.55) !important;
-    color: #ff9ed0 !important;
+    background: rgba(54, 24, 92, 0.65) !important;
+    background-color: rgba(54, 24, 92, 0.65) !important;
+    border-color: rgba(190, 150, 255, 0.5) !important;
+    color: #D6B4FF !important;
+}
+
+
+/* =========================================
+   10. FIX GREY BOXES
+   TRANSPARENT PURPLE DYNASTY & FEATURES
+   ========================================= */
+
+.dynasty-box,
+.dynasty-box > div,
+.dynasty-box > a,
+.den-box,
+.den-box > div,
+.feature-box,
+.feature-box > div,
+.feature-box > a,
+.game-stats-box,
+.sidebar-box,
+[class*="dynasty"],
+[class*="feature"],
+[class*="beetle-book"] {
+    background: rgba(54, 24, 92, 0.65) !important;
+    background-color: rgba(54, 24, 92, 0.65) !important;
+    border: 1px solid rgba(190, 150, 255, 0.5) !important;
+    box-shadow: none !important;
+    color: #D6B4FF !important;
+}
+
+
+/* =========================================
+   11. FINAL LAVENDER TEXT OVERRIDE
+   ========================================= */
+
+body,
+p,
+span,
+div,
+td,
+th,
+li,
+label,
+h1,
+h2,
+h3,
+h4,
+a,
+a:link,
+a:visited,
+.navbar li a,
+.dynasty-box,
+.den-box,
+.feature-box {
+    color: #D6B4FF !important;
+}
+
+a:hover,
+.navbar li a:hover {
+    color: #F0DFFF !important;
+}
+
+/* Buttons */
+.btn,
+button,
+input[type="button"],
+input[type="submit"] {
+    color: #D6B4FF !important;
+}
+
+/* Progress bar text */
+.progress-bar {
+    color: #F0DFFF !important;
 }
