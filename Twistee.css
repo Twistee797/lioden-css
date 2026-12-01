@@ -471,3 +471,39 @@ a[href*="showcase"],
 a[href*="achievements"] {
     color: #D6B4FF !important;
 }
+
+
+/* =========================================
+   13. SMALL ACCOUNT & HISTORY BUTTONS
+   ========================================= */
+
+/* Target the four small territory links */
+a[href*="breed"],
+a[href*="log"],
+a[href*="account"],
+a[href*="attack"] {
+    background: rgba(54, 24, 92, 0.75) !important;
+    background-color: rgba(54, 24, 92, 0.75) !important;
+    background-image: none !important;
+    color: #D6B4FF !important;
+    border: 1px solid #BFA0F5 !important;
+    box-shadow: none !important;
+}
+
+/* Remove grey backgrounds from link contents */
+a[href*="breed"] *,
+a[href*="log"] *,
+a[href*="account"] *,
+a[href*="attack"] * {
+    background-color: transparent !important;
+    color: #D6B4FF !important;
+}
+
+/* Hover effect */
+a[href*="breed"]:hover,
+a[href*="log"]:hover,
+a[href*="account"]:hover,
+a[href*="attack"]:hover {
+    background: rgba(138, 79, 255, 0.75) !important;
+    color: #F0DFFF !important;
+}
