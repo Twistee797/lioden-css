@@ -257,3 +257,38 @@ input[type="button"]:hover, input[type="submit"]:hover, button:hover, .button:ho
     box-shadow: none !important;
 }
 
+/* =========================================
+   8. CHAT BOX & DYNASTY / ACTION CARDS
+   ========================================= */
+/* Chat message rows & chat container */
+.s-chat-message,
+.s-chat-message:nth-child(even),
+.s-chat-message:nth-child(odd),
+#chatbox,
+.chatbox {
+    background: rgba(28, 16, 44, 0.9) !important;
+    color: #f5eaff !important;
+    border-color: #4a257a !important;
+}
+
+/* Dynasty / Book cards (King Dynasty, Pride Dynasty, Achievements, Showcase, Beetle Book) */
+.dynasty-box,
+.den-box,
+.feature-box,
+a.btn,
+.btn,
+.btn-default,
+.btn-primary {
+    background: rgba(34, 20, 52, 0.92) !important;
+    border: 1px solid #8a4fff !important;
+    color: #ff85c0 !important;
+}
+
+a.btn:hover,
+.btn:hover,
+.btn-default:hover,
+.btn-primary:hover {
+    background: #ff85c0 !important;
+    color: #0d0912 !important;
+}
+
