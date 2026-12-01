@@ -2,8 +2,12 @@
    1. FONTS & BACKGROUND
    ========================================= */
 body {
-    background: #0d0912 url('my gif here') fixed center;
+    background-color: #0d0912 !important;
+    background-image: url('https://tenor.com/lgnuP84bHyh.gif') !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
     background-size: cover !important;
+    background-attachment: scroll !important;
     color: #836b8e;
     font-family: Arial, sans-serif;
 }
@@ -11,8 +15,7 @@ body {
 /* =========================================
    2. MAIN CONTAINER & PANELS
    ========================================= */
-.main {
-    /* Main central content wrapper on Lioden */
+/* Main central content wrapper on Lioden */
 .container.main,
 .main,
 .box,
@@ -22,7 +25,6 @@ body {
     border-radius: 10px;
     box-shadow: 0 0 20px rgba(138, 79, 255, 0.35);
     color: #ffffff;
-}
 }
 
 /* Sidebar panels (Energy, Hunger, Bookmarks) */
@@ -38,7 +40,7 @@ body {
    ========================================= */
 /* Top bar (Username, Currency, Modbox) */
 .topbar {
-    background: rgba(10, 6, 15, 0.95);
+    background: rgba(10, 6, 15, 0.95) !important;
     border: none;
     border-bottom: 1px solid #ff85c0;
     color: #ffffff;
@@ -46,7 +48,7 @@ body {
 
 /* Main navigation bar (Den, Crossroads, Hoard) */
 .navbar {
-    background: #2b1644;
+    background: #2b1644 !important;
     border: 1px solid #8a4fff;
     border-radius: 8px;
 }
@@ -82,12 +84,12 @@ a:hover {
    5. TABLES (King Info, Pride, Dynasties)
    ========================================= */
 .table {
-    background: rgba(24, 14, 38, 0.85);
+    background: rgba(24, 14, 38, 0.85) !important;
     border: 1px solid #8a4fff;
 }
 
 /* Table headers */
-.table th, .top, .bottom {
+.table th, .table .top, .table .bottom {
     background: #3d1e66 !important;
     color: #ff85c0 !important;
     border: none !important;
@@ -125,14 +127,14 @@ a:hover {
     background: rgba(25, 14, 40, 0.85);
 }
 
-input[type="button"], input[type="submit"], button {
+input[type="button"], input[type="submit"], button, .button {
     background: #3d1e66;
     color: #ffffff;
     border: 1px solid #ff85c0;
     border-radius: 6px;
 }
 
-input[type="button"]:hover, input[type="submit"]:hover, button:hover {
+input[type="button"]:hover, input[type="submit"]:hover, button:hover, .button:hover {
     background: #ff85c0;
     color: #0d0912;
 }
