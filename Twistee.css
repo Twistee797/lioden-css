@@ -1,15 +1,64 @@
 /* =========================================
-   1. FONTS & BACKGROUND
+   1. FONTS, BACKGROUND & RAIN ANIMATION
    ========================================= */
 body {
+    position: relative;
     background-color: #0d0912 !important;
-    background-image: url('https://i.redd.it/m2oj0auo6zxf1.gif](https://i.redd.it/m2oj0auo6zxf1.gif') !important;
+    background-image: url('https://i.ibb.co/0jSGRZgD/IMG-7632.jpg') !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
     background-size: cover !important;
     background-attachment: scroll !important;
     color: #836b8e;
     font-family: Arial, sans-serif;
+}
+
+/* Animated rain overlay behind content */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.35;
+    background-image:
+        repeating-linear-gradient(
+            105deg,
+            rgba(255, 255, 255, 0) 0px,
+            rgba(255, 255, 255, 0) 14px,
+            rgba(215, 225, 255, 0.32) 15px,
+            rgba(255, 255, 255, 0) 16px
+        ),
+        repeating-linear-gradient(
+            105deg,
+            rgba(255, 255, 255, 0) 0px,
+            rgba(255, 255, 255, 0) 27px,
+            rgba(255, 133, 192, 0.22) 28px,
+            rgba(255, 255, 255, 0) 29px
+        );
+    background-size: 260px 260px, 380px 380px;
+    animation: liodenRain 0.55s linear infinite;
+}
+
+@keyframes liodenRain {
+    0% {
+        background-position: 0px 0px, 0px 0px;
+    }
+    100% {
+        background-position: -90px 260px, -130px 380px;
+    }
+}
+
+/* Keep Lioden layout above the rain layer */
+.container.main,
+.main,
+.box,
+.well,
+.panel,
+.topbar,
+.navbar {
+    position: relative;
+    z-index: 1;
 }
 
 /* =========================================
@@ -25,6 +74,11 @@ body {
     border-radius: 10px;
     box-shadow: 0 0 20px rgba(138, 79, 255, 0.35);
     color: #ffffff;
+}
+
+/* Removes default grey/white inner column background */
+.col-md-9 {
+    background: none !important;
 }
 
 /* Sidebar panels (Energy, Hunger, Bookmarks) */
