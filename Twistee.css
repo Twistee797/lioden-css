@@ -722,24 +722,3 @@ footer a:has(img[src*="human" i]) {
 }
 
 
-
-
-/* Reveal the animated rain background */
-html,
-body {
-    background-color: transparent !important;
-    background-image: none !important;
-}
-
-/* Remove solid purple from main page containers */
-#container,
-#content,
-#main,
-#maincontent,
-#page,
-#wrap,
-#wrapper {
-    background-color: transparent !important;
-    background-image: none !important;
-}
-
