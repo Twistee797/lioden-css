@@ -616,3 +616,11 @@ a[href*="account-settings.php"] {
     color: #D6B4FF !important;
 }
 
+/* Remove Human Made badge from footer */
+#footer a:has(img[alt*="human" i]),
+footer a:has(img[alt*="human" i]),
+#footer a:has(img[src*="human" i]),
+footer a:has(img[src*="human" i]) {
+    display: none !important;
+}
+
