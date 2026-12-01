@@ -1,5 +1,5 @@
 /* =========================================
-   1. FONTS, BACKGROUND & ANIMATED RAIN/BUTTERFLIES
+   1. FONTS, BACKGROUND & ANIMATED RAIN
    ========================================= */
 body {
     position: relative;
@@ -15,7 +15,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Animated rain and butterfly overlay */
+/* Animated rain overlay */
 body::before {
     content: "";
     position: fixed;
@@ -23,12 +23,9 @@ body::before {
     pointer-events: none;
     z-index: 0;
     transform: rotate(10deg);
-    /* Raindrop layers */
     background-image:
-        /* Layer 1: raindrops */
         radial-gradient(2.2px 9px at 24px 30px, rgba(240, 245, 255, 0.45) 0%, rgba(210, 220, 255, 0.2) 55%, transparent 100%),
         radial-gradient(2px 8px at 88px 115px, rgba(255, 190, 230, 0.35) 0%, rgba(210, 220, 255, 0.15) 55%, transparent 100%),
-        /* Subtle butterfly shapes */
         radial-gradient(6px 5px at 130px 60px, rgba(255, 150, 200, 0.18) 0%, transparent 70%),
         radial-gradient(5px 7px at 215px 180px, rgba(200, 180, 255, 0.15) 0%, transparent 70%);
     background-size: 300px 260px;
@@ -54,7 +51,7 @@ body::before {
    2. MAIN CONTAINER & INNER BOXES
    ========================================= */
 .container.main, .main, .box, .well {
-    background: rgba(18, 11, 28, 0.88) !important;
+    background: rgba(18, 11, 28, 0.72) !important;
     border: 1px solid #8a4fff !important;
     border-radius: 10px;
     box-shadow: 0 0 20px rgba(138, 79, 255, 0.35);
@@ -69,14 +66,14 @@ body::before {
    3. NAVIGATION BARS & BUTTONS
    ========================================= */
 .topbar {
-    background: rgba(10, 6, 15, 0.95) !important;
+    background: rgba(10, 6, 15, 0.92) !important;
     border: none;
     border-bottom: 1px solid #ff85c0;
     color: #ffffff;
 }
 
 .navbar {
-    background: #2b1644 !important;
+    background: rgba(43, 22, 68, 0.85) !important;
     border: 1px solid #8a4fff;
     border-radius: 8px;
 }
@@ -91,44 +88,55 @@ body::before {
     border-radius: 5px;
 }
 
-/* Buttons & action links */
-a.btn, .btn, .btn-default, .btn-primary {
-    background: rgba(34, 20, 52, 0.92) !important;
-    border: 1px solid #8a4fff !important;
-    color: #ff85c0 !important;
+/* Buttons & action links (Spar, Reclaim, Post, etc.) */
+a.btn,
+.btn,
+.btn-default,
+.btn-primary,
+button,
+input[type="button"],
+input[type="submit"] {
+    background: rgba(54, 28, 86, 0.55) !important;
+    background-color: rgba(54, 28, 86, 0.55) !important;
+    border: 1px solid rgba(182, 126, 255, 0.55) !important;
+    color: #f7ebff !important;
+    box-shadow: none !important;
 }
 
-a.btn:hover, .btn:hover, .btn-default:hover, .btn-primary:hover {
-    background: #ff85c0 !important;
-    color: #0d0912 !important;
+a.btn:hover,
+.btn:hover,
+.btn-default:hover,
+.btn-primary:hover,
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background: rgba(138, 79, 255, 0.72) !important;
+    background-color: rgba(138, 79, 255, 0.72) !important;
+    color: #ffffff !important;
 }
 
 /* =========================================
    4. CAVE LINKS (Custom Images)
    ========================================= */
-/* Target the specific cave grid */
 .cave-grid, .mound-grid {
     background: transparent !important;
     border: none !important;
 }
 
-/* --- DEN 1 (Unsorted 15) --- */
-/* Replace link text and background with image */
 .cave-grid:nth-child(1) a {
     display: block;
     width: 100%;
-    height: 110px; /* Adjust height to match image */
+    height: 110px;
     background-image: url('https://i.ibb.co/tpywXHPf/IMG-7646.jpg') !important;
     background-size: cover !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
     border: 1px solid #8a4fff !important;
     border-radius: 8px;
-    color: transparent !important; /* Hide text */
+    color: transparent !important;
     font-size: 0 !important;
 }
 
-/* --- DEN 2 (Mutes) --- */
 .cave-grid:nth-child(2) a {
     display: block;
     width: 100%;
@@ -143,7 +151,6 @@ a.btn:hover, .btn:hover, .btn-default:hover, .btn-primary:hover {
     font-size: 0 !important;
 }
 
-/* --- DEN 3 (Breeders/Giveaway) --- */
 .cave-grid:nth-child(3) a {
     display: block;
     width: 100%;
@@ -158,8 +165,6 @@ a.btn:hover, .btn:hover, .btn-default:hover, .btn-primary:hover {
     font-size: 0 !important;
 }
 
-/* --- BEETLE DEN --- */
-/* Target the separate beetle grid */
 .mound-grid .cave-grid:nth-child(1) a {
     display: block;
     width: 100%;
@@ -174,10 +179,9 @@ a.btn:hover, .btn:hover, .btn-default:hover, .btn-primary:hover {
     font-size: 0 !important;
 }
 
-/* Apply purple tinge to default image boxes (Unsorted, Nesting, Pride Overview) */
-.cave-grid:nth-child(4) a, /* Unsorted 2 */
-.cave-grid:nth-child(5) a, /* Nesting */
-.cave-grid:nth-child(6) a { /* Pride Overview */
+.cave-grid:nth-child(4) a,
+.cave-grid:nth-child(5) a,
+.cave-grid:nth-child(6) a {
     filter: hue-rotate(260deg) saturate(1.5) brightness(0.9);
     border: 1px solid #8a4fff !important;
     border-radius: 8px;
@@ -186,10 +190,9 @@ a.btn:hover, .btn:hover, .btn-default:hover, .btn-primary:hover {
 /* =========================================
    5. COMMENTS & CHAT BOX (Custom Background Image)
    ========================================= */
-/* Comments Area (Den Wall) */
 .comment, .comment-box, .box .well {
     background-image:
-        linear-gradient(rgba(28, 16, 44, 0.85), rgba(28, 16, 44, 0.85)),
+        linear-gradient(rgba(28, 16, 44, 0.72), rgba(28, 16, 44, 0.72)),
         url('https://i.ibb.co/DgWg843c/IMG-7650.jpg') !important;
     background-size: cover !important;
     background-position: center !important;
@@ -197,45 +200,40 @@ a.btn:hover, .btn:hover, .btn-default:hover, .btn-primary:hover {
     color: #f5eaff !important;
 }
 
-/* Chat Box Area */
 #chatbox, .chatbox, .s-chat-message {
     background-image:
-        linear-gradient(rgba(28, 16, 44, 0.88), rgba(28, 16, 44, 0.88)),
+        linear-gradient(rgba(28, 16, 44, 0.75), rgba(28, 16, 44, 0.75)),
         url('https://i.ibb.co/DgWg843c/IMG-7650.jpg') !important;
     background-size: cover !important;
     background-position: center !important;
     color: #f5eaff !important;
 }
 
-/* Override default chat colors */
 .s-chat-message:nth-child(even) { background-color: transparent !important; }
 .s-chat-message:nth-child(odd) { background-color: transparent !important; }
 
 /* =========================================
    6. GAME STATS & PROGRESS BARS (Sparkles)
    ========================================= */
-/* Game Stats Box */
 .game-stats-box, .sidebar-box {
-    background: rgba(34, 20, 52, 0.92) !important;
+    background: rgba(34, 20, 52, 0.65) !important;
     border: 1px solid #ff85c0 !important;
 }
 
-/* Progress Bars container */
 .progress {
-    background: #1a0e26 !important;
+    background: rgba(26, 14, 38, 0.75) !important;
     border: 1px solid #4a257a;
     position: relative;
 }
 
-/* The actual bar fill (Purple with sparkle) */
 .progress-bar {
     background: #8a4fff !important;
     background-image: repeating-linear-gradient(
         135deg,
         transparent,
         transparent 4px,
-        rgba(255, 255, 255, 0.15) 5px,
-        rgba(255, 255, 255, 0.15) 7px
+        rgba(255, 255, 255, 0.18) 5px,
+        rgba(255, 255, 255, 0.18) 7px
     ) !important;
     color: #ffffff !important;
     font-weight: bold;
@@ -243,11 +241,31 @@ a.btn:hover, .btn:hover, .btn-default:hover, .btn-primary:hover {
 }
 
 /* =========================================
-   7. DYNASTY/BOOK CARDS (Transparent)
+   7. TRANSPARENT PURPLE PANELS, TABLES & DYNASTY CARDS
    ========================================= */
-.dynasty-box, .den-box, .feature-box {
-    background: rgba(24, 14, 38, 0.4) !important; /* Highly transparent */
-    border: 1px solid #8a4fff !important;
+.dynasty-box,
+.den-box,
+.feature-box,
+.alert,
+.alert-info,
+.alert-warning,
+.alert-danger,
+.alert-success,
+.table,
+.table > tbody > tr > td,
+.table > tbody > tr > th,
+.table > thead > tr > th,
+.table-striped > tbody > tr:nth-of-type(odd),
+.table-striped > tbody > tr:nth-of-type(even),
+.panel,
+.panel-body,
+.panel-heading,
+.list-group-item {
+    background: rgba(42, 22, 68, 0.48) !important;
+    background-color: rgba(42, 22, 68, 0.48) !important;
+    color: #f7ebff !important;
+    border-color: rgba(182, 126, 255, 0.45) !important;
+    box-shadow: none !important;
 }
 
 /* =========================================
@@ -269,21 +287,21 @@ a:hover {
 }
 
 /* =========================================
-   9. FANCY FOOTER
+   9. FANCY FOOTER (NO HUMAN MADE BADGE)
    ========================================= */
 #footer, footer {
     margin-top: 30px;
     padding: 25px !important;
     background:
-        linear-gradient(to bottom, rgba(28, 16, 44, 0.9), rgba(10, 6, 15, 0.95)),
-        url('https://i.ibb.co/JRrGcKsC/IMG-7634.jpg') !important; /* Reuse background subtly */
+        linear-gradient(to bottom, rgba(28, 16, 44, 0.85), rgba(10, 6, 15, 0.92)),
+        url('https://i.ibb.co/JRrGcKsC/IMG-7634.jpg') !important;
     background-position: bottom !important;
     background-size: cover !important;
     border-top: 2px solid #8a4fff !important;
     border-radius: 15px 15px 0 0;
     color: #e6d6f0 !important;
     text-align: center;
-    font-family: 'Times New Roman', serif; /* Fancy serif font */
+    font-family: 'Times New Roman', serif;
     font-size: 1.1em;
     box-shadow: 0 -10px 30px rgba(138, 79, 255, 0.2);
 }
@@ -299,69 +317,70 @@ a:hover {
     text-shadow: 0 0 8px #ff85c0;
 }
 
-/* =========================================
-   TRANSPARENT PURPLE OVERRIDE (REVERT FIX)
-   ========================================= */
-.alert,
-.alert-info,
-.alert-warning,
-.alert-danger,
-.alert-success,
-.table,
-.table > tbody > tr > td,
-.table > tbody > tr > th,
-.table > thead > tr > th,
-.table-striped > tbody > tr:nth-of-type(odd),
-.table-striped > tbody > tr:nth-of-type(even),
-.panel-body,
-.panel-heading,
-.well,
-.box,
-.list-group-item {
-    background: rgba(34, 18, 56, 0.58) !important;
-    background-color: rgba(34, 18, 56, 0.58) !important;
-    color: #f5eaff !important;
-    border-color: rgba(168, 108, 255, 0.45) !important;
-}
-
-/* Keep custom image backgrounds on comments & chat if set above */
-.comment,
-.comment-box,
-#chatbox,
-.chatbox,
-.s-chat-message,
-.s-chat-message:nth-child(even),
-.s-chat-message:nth-child(odd) {
-    background-color: rgba(28, 16, 44, 0.65) !important;
-    color: #f5eaff !important;
+/* Hide Human Made sticker / badge in footer if present */
+#footer img[alt*="Human" i],
+footer img[alt*="Human" i],
+#footer img[src*="human" i],
+footer img[src*="human" i],
+#footer .human-made,
+footer .human-made {
+    display: none !important;
 }
 
 /* =========================================
-   WHITE BUTTERFLIES (~3.2s DRIFT PASS)
+   10. PURE-CSS WHITE BUTTERFLIES (~3.2s PASS)
    ========================================= */
 body::after {
     content: "";
     position: fixed;
-    inset: -12%;
+    top: 0;
+    left: 0;
+    width: 11px;
+    height: 9px;
     pointer-events: none;
     z-index: 2;
     opacity: 0;
-    background-color: transparent;
-    background-repeat: no-repeat;
-    background-image:
-        /* Butterfly 1 (upper-left to mid-right) */
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 56'%3E%3Cg fill='%23ffffff' fill-opacity='0.82'%3E%3Cpath d='M30 27 C22 10, 5 7, 6 21 C7 29, 19 31, 30 29 Z'/%3E%3Cpath d='M34 27 C42 10, 59 7, 58 21 C57 29, 45 31, 34 29 Z'/%3E%3Cpath d='M30 29 C21 31, 12 39, 16 46 C20 51, 28 43, 31 32 Z'/%3E%3Cpath d='M34 29 C43 31, 52 39, 48 46 C44 51, 36 43, 33 32 Z'/%3E%3Cellipse cx='32' cy='29' rx='1.5' ry='9' fill='%23f7e8ff'/%3E%3C/g%3E%3C/svg%3E"),
-        /* Butterfly 2 (lower-left to upper-right) */
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 56'%3E%3Cg fill='%23ffffff' fill-opacity='0.68'%3E%3Cpath d='M30 27 C22 10, 5 7, 6 21 C7 29, 19 31, 30 29 Z'/%3E%3Cpath d='M34 27 C42 10, 59 7, 58 21 C57 29, 45 31, 34 29 Z'/%3E%3Cpath d='M30 29 C21 31, 12 39, 16 46 C20 51, 28 43, 31 32 Z'/%3E%3Cpath d='M34 29 C43 31, 52 39, 48 46 C44 51, 36 43, 33 32 Z'/%3E%3Cellipse cx='32' cy='29' rx='1.5' ry='9' fill='%23f7e8ff'/%3E%3C/g%3E%3C/svg%3E"),
-        /* Butterfly 3 (smaller trailing white butterfly) */
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 56'%3E%3Cg fill='%23ffffff' fill-opacity='0.6'%3E%3Cpath d='M30 27 C22 10, 5 7, 6 21 C7 29, 19 31, 30 29 Z'/%3E%3Cpath d='M34 27 C42 10, 59 7, 58 21 C57 29, 45 31, 34 29 Z'/%3E%3Cpath d='M30 29 C21 31, 12 39, 16 46 C20 51, 28 43, 31 32 Z'/%3E%3Cpath d='M34 29 C43 31, 52 39, 48 46 C44 51, 36 43, 33 32 Z'/%3E%3Cellipse cx='32' cy='29' rx='1.5' ry='9' fill='%23f7e8ff'/%3E%3C/g%3E%3C/svg%3E");
-    background-size: 28px 25px, 22px 20px, 18px 16px;
-    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.55));
-    animation: whiteButterfliesPass 3.2s ease-in-out infinite;
+    border-radius: 55% 45% 25% 55%;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow:
+        0 0 8px rgba(255, 255, 255, 0.75),
+        -46px 26px 0 -1px rgba(255, 255, 255, 0.72),
+        42px -22px 0 -2px rgba(255, 255, 255, 0.65),
+        -20px -36px 0 -2px rgba(255, 255, 255, 0.6),
+        28px 34px 0 -2px rgba(255, 255, 255, 0.58);
+    animation: whiteButterfliesPure 3.2s ease-in-out infinite;
 }
 
-@keyframes whiteButterfliesPass {
+@keyframes whiteButterfliesPure {
     0% {
         opacity: 0;
-        background-position: 6% 74%, 14% 88%, 2%
+        transform: translate3d(-8vw, 72vh, 0) rotate(-12deg) scaleX(0.55);
+    }
+    15% {
+        opacity: 0.88;
+    }
+    35% {
+        transform: translate3d(28vw, 54vh, 0) rotate(8deg) scaleX(1.12);
+    }
+    55% {
+        opacity: 0.92;
+        transform: translate3d(56vw, 40vh, 0) rotate(-10deg) scaleX(0.58);
+    }
+    75% {
+        transform: translate3d(80vw, 26vh, 0) rotate(10deg) scaleX(1.08);
+    }
+    90% {
+        opacity: 0.7;
+    }
+    100% {
+        opacity: 0;
+        transform: translate3d(108vw, 14vh, 0) rotate(-8deg) scaleX(0.6);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::after {
+        animation: none;
+        opacity: 0;
+    }
 }
