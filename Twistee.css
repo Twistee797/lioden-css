@@ -1,11 +1,5 @@
 /* =========================================
-   1. FONTS, BACKGROUND & RAIN ANIMATION
-   ========================================= */
-/* =========================================
-   1. FONTS, BACKGROUND & RAIN ANIMATION
-   ========================================= */
-/* =========================================
-   1. FONTS, BACKGROUND & RAINDROP ANIMATION
+   1. FONTS, BACKGROUND & ANIMATED RAIN/BUTTERFLIES
    ========================================= */
 body {
     position: relative;
@@ -21,7 +15,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Foreground layer: distinct falling raindrops */
+/* Animated rain and butterfly overlay */
 body::before {
     content: "";
     position: fixed;
@@ -29,73 +23,37 @@ body::before {
     pointer-events: none;
     z-index: 0;
     transform: rotate(10deg);
+    /* Raindrop layers */
     background-image:
-        radial-gradient(2.2px 9px at 24px 30px, rgba(240, 245, 255, 0.55) 0%, rgba(210, 220, 255, 0.25) 55%, transparent 100%),
-        radial-gradient(2px 8px at 88px 115px, rgba(255, 190, 230, 0.45) 0%, rgba(210, 220, 255, 0.2) 55%, transparent 100%),
-        radial-gradient(2.4px 10px at 152px 55px, rgba(240, 245, 255, 0.5) 0%, rgba(210, 220, 255, 0.22) 55%, transparent 100%),
-        radial-gradient(1.8px 7px at 210px 165px, rgba(230, 235, 255, 0.48) 0%, rgba(210, 220, 255, 0.18) 55%, transparent 100%),
-        radial-gradient(2.2px 9px at 268px 95px, rgba(255, 180, 225, 0.42) 0%, rgba(210, 220, 255, 0.2) 55%, transparent 100%);
-    background-size: 300px 220px;
-    animation: rainDropsFront 0.65s linear infinite;
+        /* Layer 1: raindrops */
+        radial-gradient(2.2px 9px at 24px 30px, rgba(240, 245, 255, 0.45) 0%, rgba(210, 220, 255, 0.2) 55%, transparent 100%),
+        radial-gradient(2px 8px at 88px 115px, rgba(255, 190, 230, 0.35) 0%, rgba(210, 220, 255, 0.15) 55%, transparent 100%),
+        /* Subtle butterfly shapes */
+        radial-gradient(6px 5px at 130px 60px, rgba(255, 150, 200, 0.18) 0%, transparent 70%),
+        radial-gradient(5px 7px at 215px 180px, rgba(200, 180, 255, 0.15) 0%, transparent 70%);
+    background-size: 300px 260px;
+    animation: rainDropsFancy 1.2s linear infinite;
 }
 
-/* Background layer: smaller, softer distant droplets */
-body::after {
-    content: "";
-    position: fixed;
-    inset: -15%;
-    pointer-events: none;
-    z-index: 0;
-    transform: rotate(10deg);
-    background-image:
-        radial-gradient(1.4px 6px at 45px 80px, rgba(225, 232, 255, 0.35) 0%, transparent 100%),
-        radial-gradient(1.5px 6px at 115px 25px, rgba(244, 162, 209, 0.3) 0%, transparent 100%),
-        radial-gradient(1.3px 5px at 175px 140px, rgba(225, 232, 255, 0.32) 0%, transparent 100%),
-        radial-gradient(1.5px 6px at 235px 45px, rgba(225, 232, 255, 0.3) 0%, transparent 100%);
-    background-size: 260px 180px;
-    animation: rainDropsBack 1.05s linear infinite;
-}
-
-@keyframes rainDropsFront {
+@keyframes rainDropsFancy {
     0% {
         background-position: 0px 0px;
     }
     100% {
-        background-position: 0px 220px;
+        background-position: 0px 260px;
     }
 }
 
-@keyframes rainDropsBack {
-    0% {
-        background-position: 0px 0px;
-    }
-    100% {
-        background-position: 0px 180px;
-    }
-}
-
-/* Keep Lioden layout above both rain layers */
-.container.main,
-.main,
-.box,
-.well,
-.panel,
-.topbar,
-.navbar {
+/* Keep layout above rain */
+.container.main, .main, .box, .well, .panel, .topbar, .navbar {
     position: relative;
     z-index: 1;
 }
 
-
-}
-
 /* =========================================
-   2. MAIN CONTAINER, INNER BOXES & PANELS
+   2. MAIN CONTAINER & INNER BOXES
    ========================================= */
-.container.main,
-.main,
-.box,
-.well {
+.container.main, .main, .box, .well {
     background: rgba(18, 11, 28, 0.88) !important;
     border: 1px solid #8a4fff !important;
     border-radius: 10px;
@@ -107,29 +65,8 @@ body::after {
     background: none !important;
 }
 
-/* Darken light-grey inner bars, alerts & comment cards */
-.breadcrumb,
-.alert,
-.alert-info,
-.alert-warning,
-.alert-danger,
-.comment,
-.comment-box {
-    background: rgba(31, 18, 48, 0.9) !important;
-    border-color: #7c4dff !important;
-    color: #f5eaff !important;
-}
-
-/* Sidebar panels (Energy, Hunger, Bookmarks) */
-.panel {
-    background: rgba(34, 20, 52, 0.92) !important;
-    border: 1px solid #ff85c0 !important;
-    border-radius: 8px;
-    color: #ffffff;
-}
-
 /* =========================================
-   3. NAVIGATION BARS
+   3. NAVIGATION BARS & BUTTONS
    ========================================= */
 .topbar {
     background: rgba(10, 6, 15, 0.95) !important;
@@ -154,11 +91,171 @@ body::after {
     border-radius: 5px;
 }
 
+/* Buttons & action links */
+a.btn, .btn, .btn-default, .btn-primary {
+    background: rgba(34, 20, 52, 0.92) !important;
+    border: 1px solid #8a4fff !important;
+    color: #ff85c0 !important;
+}
+
+a.btn:hover, .btn:hover, .btn-default:hover, .btn-primary:hover {
+    background: #ff85c0 !important;
+    color: #0d0912 !important;
+}
+
 /* =========================================
-   4. HEADINGS & LINKS
+   4. CAVE LINKS (Custom Images)
+   ========================================= */
+/* Target the specific cave grid */
+.cave-grid, .mound-grid {
+    background: transparent !important;
+    border: none !important;
+}
+
+/* --- DEN 1 (Unsorted 15) --- */
+/* Replace link text and background with image */
+.cave-grid:nth-child(1) a {
+    display: block;
+    width: 100%;
+    height: 110px; /* Adjust height to match image */
+    background-image: url('https://i.ibb.co/tpywXHPf/IMG-7646.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    border: 1px solid #8a4fff !important;
+    border-radius: 8px;
+    color: transparent !important; /* Hide text */
+    font-size: 0 !important;
+}
+
+/* --- DEN 2 (Mutes) --- */
+.cave-grid:nth-child(2) a {
+    display: block;
+    width: 100%;
+    height: 110px;
+    background-image: url('https://i.ibb.co/d47HqpdN/IMG-7647.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    border: 1px solid #8a4fff !important;
+    border-radius: 8px;
+    color: transparent !important;
+    font-size: 0 !important;
+}
+
+/* --- DEN 3 (Breeders/Giveaway) --- */
+.cave-grid:nth-child(3) a {
+    display: block;
+    width: 100%;
+    height: 110px;
+    background-image: url('https://i.ibb.co/sdrKYxvt/IMG-7648.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    border: 1px solid #8a4fff !important;
+    border-radius: 8px;
+    color: transparent !important;
+    font-size: 0 !important;
+}
+
+/* --- BEETLE DEN --- */
+/* Target the separate beetle grid */
+.mound-grid .cave-grid:nth-child(1) a {
+    display: block;
+    width: 100%;
+    height: 110px;
+    background-image: url('https://i.ibb.co/svDHh3Vv/IMG-7649.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    border: 1px solid #8a4fff !important;
+    border-radius: 8px;
+    color: transparent !important;
+    font-size: 0 !important;
+}
+
+/* Apply purple tinge to default image boxes (Unsorted, Nesting, Pride Overview) */
+.cave-grid:nth-child(4) a, /* Unsorted 2 */
+.cave-grid:nth-child(5) a, /* Nesting */
+.cave-grid:nth-child(6) a { /* Pride Overview */
+    filter: hue-rotate(260deg) saturate(1.5) brightness(0.9);
+    border: 1px solid #8a4fff !important;
+    border-radius: 8px;
+}
+
+/* =========================================
+   5. COMMENTS & CHAT BOX (Custom Background Image)
+   ========================================= */
+/* Comments Area (Den Wall) */
+.comment, .comment-box, .box .well {
+    background-image:
+        linear-gradient(rgba(28, 16, 44, 0.85), rgba(28, 16, 44, 0.85)),
+        url('https://i.ibb.co/DgWg843c/IMG-7650.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    border: 1px solid #7c4dff !important;
+    color: #f5eaff !important;
+}
+
+/* Chat Box Area */
+#chatbox, .chatbox, .s-chat-message {
+    background-image:
+        linear-gradient(rgba(28, 16, 44, 0.88), rgba(28, 16, 44, 0.88)),
+        url('https://i.ibb.co/DgWg843c/IMG-7650.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    color: #f5eaff !important;
+}
+
+/* Override default chat colors */
+.s-chat-message:nth-child(even) { background-color: transparent !important; }
+.s-chat-message:nth-child(odd) { background-color: transparent !important; }
+
+/* =========================================
+   6. GAME STATS & PROGRESS BARS (Sparkles)
+   ========================================= */
+/* Game Stats Box */
+.game-stats-box, .sidebar-box {
+    background: rgba(34, 20, 52, 0.92) !important;
+    border: 1px solid #ff85c0 !important;
+}
+
+/* Progress Bars container */
+.progress {
+    background: #1a0e26 !important;
+    border: 1px solid #4a257a;
+    position: relative;
+}
+
+/* The actual bar fill (Purple with sparkle) */
+.progress-bar {
+    background: #8a4fff !important;
+    background-image: repeating-linear-gradient(
+        135deg,
+        transparent,
+        transparent 4px,
+        rgba(255, 255, 255, 0.15) 5px,
+        rgba(255, 255, 255, 0.15) 7px
+    ) !important;
+    color: #ffffff !important;
+    font-weight: bold;
+    text-shadow: 0 0 4px #ff85c0;
+}
+
+/* =========================================
+   7. DYNASTY/BOOK CARDS (Transparent)
+   ========================================= */
+.dynasty-box, .den-box, .feature-box {
+    background: rgba(24, 14, 38, 0.4) !important; /* Highly transparent */
+    border: 1px solid #8a4fff !important;
+}
+
+/* =========================================
+   8. HEADINGS, LINKS & TEXT
    ========================================= */
 h1, h2, h3 {
     color: #ff85c0;
+    text-shadow: 0 0 4px rgba(255, 133, 192, 0.5);
 }
 
 a:link, a:visited {
@@ -172,123 +269,32 @@ a:hover {
 }
 
 /* =========================================
-   5. TABLES (King Info, Pride, Dynasties)
+   9. FANCY FOOTER
    ========================================= */
-.table {
-    background: rgba(24, 14, 38, 0.88) !important;
-    border: 1px solid #8a4fff;
+#footer, footer {
+    margin-top: 30px;
+    padding: 25px !important;
+    background:
+        linear-gradient(to bottom, rgba(28, 16, 44, 0.9), rgba(10, 6, 15, 0.95)),
+        url('https://i.ibb.co/JRrGcKsC/IMG-7634.jpg') !important; /* Reuse background subtly */
+    background-position: bottom !important;
+    background-size: cover !important;
+    border-top: 2px solid #8a4fff !important;
+    border-radius: 15px 15px 0 0;
+    color: #e6d6f0 !important;
+    text-align: center;
+    font-family: 'Times New Roman', serif; /* Fancy serif font */
+    font-size: 1.1em;
+    box-shadow: 0 -10px 30px rgba(138, 79, 255, 0.2);
 }
 
-.table th, .table .top, .table .bottom {
-    background: #3d1e66 !important;
+#footer a, footer a {
     color: #ff85c0 !important;
-    border: none !important;
+    font-weight: bold;
+    margin: 0 10px;
 }
 
-.table td {
-    background: transparent !important;
-    border-top: 1px solid #4a257a !important;
-    color: #ffffff;
+#footer a:hover, footer a:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 8px #ff85c0;
 }
-
-/* =========================================
-   6. CAVES & MOUNDS
-   ========================================= */
-.cave-grid, .mound-grid {
-    background: rgba(34, 20, 52, 0.9);
-    border: 1px solid #8a4fff;
-    border-radius: 8px;
-    color: #ffffff;
-}
-
-.cave-grid:hover, .mound-grid:hover {
-    border-color: #ff85c0;
-}
-
-/* =========================================
-   7. CHATBOX & BUTTONS
-   ========================================= */
-.s-chat-message:nth-child(even) {
-    background: rgba(45, 25, 70, 0.85);
-}
-
-.s-chat-message:nth-child(odd) {
-    background: rgba(25, 14, 40, 0.85);
-}
-
-input[type="button"], input[type="submit"], button, .button {
-    background: #3d1e66;
-    color: #ffffff;
-    border: 1px solid #ff85c0;
-    border-radius: 6px;
-}
-
-input[type="button"]:hover, input[type="submit"]:hover, button:hover, .button:hover {
-    background: #ff85c0;
-    color: #0d0912;
-}
-
-/* Remove unwanted light/default borders around main containers & columns */
-.container.main,
-.container.main > .row,
-.container.main > .row > div,
-.col-md-9,
-.col-md-3 {
-    border: none !important;
-    box-shadow: none !important;
-}
-
-/* Keep only the single clean purple border on your main box */
-.container.main {
-    background: rgba(18, 11, 28, 0.88) !important;
-    border: 1px solid #8a4fff !important;
-    border-radius: 10px;
-    box-shadow: 0 0 20px rgba(138, 79, 255, 0.35) !important;
-}
-
-/* Remove double borders inside nested wells/boxes/panels */
-.box .box,
-.well .well,
-.panel .panel,
-.box .well,
-.well .box {
-    border: none !important;
-    background: transparent !important;
-    box-shadow: none !important;
-}
-
-/* =========================================
-   8. CHAT BOX & DYNASTY / ACTION CARDS
-   ========================================= */
-/* Chat message rows & chat container */
-.s-chat-message,
-.s-chat-message:nth-child(even),
-.s-chat-message:nth-child(odd),
-#chatbox,
-.chatbox {
-    background: rgba(28, 16, 44, 0.9) !important;
-    color: #f5eaff !important;
-    border-color: #4a257a !important;
-}
-
-/* Dynasty / Book cards (King Dynasty, Pride Dynasty, Achievements, Showcase, Beetle Book) */
-.dynasty-box,
-.den-box,
-.feature-box,
-a.btn,
-.btn,
-.btn-default,
-.btn-primary {
-    background: rgba(34, 20, 52, 0.92) !important;
-    border: 1px solid #8a4fff !important;
-    color: #ff85c0 !important;
-}
-
-a.btn:hover,
-.btn:hover,
-.btn-default:hover,
-.btn-primary:hover {
-    background: #ff85c0 !important;
-    color: #0d0912 !important;
-}
-
