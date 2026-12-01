@@ -12,10 +12,17 @@ body {
    2. MAIN CONTAINER & PANELS
    ========================================= */
 .main {
-    background: rgba(15, 10, 22, 0.88);
-    border: 1px solid #8a4fff;
+    /* Main central content wrapper on Lioden */
+.container.main,
+.main,
+.box,
+.well {
+    background: rgba(15, 10, 22, 0.88) !important;
+    border: 1px solid #8a4fff !important;
     border-radius: 10px;
     box-shadow: 0 0 20px rgba(138, 79, 255, 0.35);
+    color: #ffffff;
+}
 }
 
 /* Sidebar panels (Energy, Hunger, Bookmarks) */
