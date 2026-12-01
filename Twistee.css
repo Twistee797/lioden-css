@@ -440,85 +440,34 @@ input[type="submit"] {
 
 
 /* =========================================
-   12. FORCE ALL DYNASTY & FEATURE BOXES PURPLE
+   12. LIODEN DYNASTY & FEATURE LINKS
    ========================================= */
 
-/* Dynasty and feature cards */
-.dynasty-box,
-.dynasty-box > div,
-.dynasty-box > a,
-.den-box,
-.den-box > div,
-.feature-box,
-.feature-box > div,
-.feature-box > a,
-[class*="dynasty"],
-[class*="feature"],
-[class*="beetle-book"],
-[class*="showcase"],
-[class*="achievement"] {
-    background: rgba(54, 24, 92, 0.75) !important;
-    background-color: rgba(54, 24, 92, 0.75) !important;
-    border-color: #BFA0F5 !important;
-    box-shadow: none !important;
-    color: #D6B4FF !important;
-}
-
-/* Green buttons and account buttons */
-.btn-success,
-a.btn-success,
-.btn-info,
-.btn-warning,
-.btn-default,
-button,
-input[type="submit"],
-input[type="button"] {
-    background: rgba(54, 24, 92, 0.75) !important;
-    background-color: rgba(54, 24, 92, 0.75) !important;
+.dynastylist,
+a:has(.dynastylist),
+.dynastylist .left {
+    background: rgba(54, 24, 92, 0.65) !important;
+    background-color: rgba(54, 24, 92, 0.65) !important;
     border: 1px solid #BFA0F5 !important;
     color: #D6B4FF !important;
     box-shadow: none !important;
 }
 
-/* Hover effects */
-.btn-success:hover,
-.btn-info:hover,
-.btn-warning:hover,
-.btn-default:hover {
-    background: rgba(138, 79, 255, 0.65) !important;
-    color: #F0DFFF !important;
-}
-
-/* Remove green backgrounds from nested card headers */
-.panel-success,
-.panel-success > .panel-heading,
-.panel-success > .panel-body {
-    background: rgba(54, 24, 92, 0.75) !important;
-    background-color: rgba(54, 24, 92, 0.75) !important;
-    color: #D6B4FF !important;
-    border-color: #BFA0F5 !important;
-}
-
-
-/* =========================================
-   12. CLICKABLE TERRITORY LINKS
-   ========================================= */
-
-a[href*="dynasty"],
-a[href*="achievement"],
-a[href*="showcase"],
-a[href*="beetle"] {
-    background: rgba(54, 24, 92, 0.75) !important;
-    background-color: rgba(54, 24, 92, 0.75) !important;
-    color: #D6B4FF !important;
-    border: 1px solid #BFA0F5 !important;
+/* Images remain visible */
+.dynastylist img {
+    opacity: 1 !important;
 }
 
 /* Hover */
-a[href*="dynasty"]:hover,
-a[href*="achievement"]:hover,
-a[href*="showcase"]:hover,
-a[href*="beetle"]:hover {
+.dynastylist:hover,
+a:has(.dynastylist):hover {
     background: rgba(138, 79, 255, 0.65) !important;
     color: #F0DFFF !important;
+}
+
+/* Beetle Book and related feature links */
+a[href*="beetle"],
+a[href*="showcase"],
+a[href*="achievements"] {
+    color: #D6B4FF !important;
 }
