@@ -437,3 +437,64 @@ input[type="submit"] {
 .progress-bar {
     color: #F0DFFF !important;
 }
+
+
+/* =========================================
+   12. FORCE ALL DYNASTY & FEATURE BOXES PURPLE
+   ========================================= */
+
+/* Dynasty and feature cards */
+.dynasty-box,
+.dynasty-box > div,
+.dynasty-box > a,
+.den-box,
+.den-box > div,
+.feature-box,
+.feature-box > div,
+.feature-box > a,
+[class*="dynasty"],
+[class*="feature"],
+[class*="beetle-book"],
+[class*="showcase"],
+[class*="achievement"] {
+    background: rgba(54, 24, 92, 0.75) !important;
+    background-color: rgba(54, 24, 92, 0.75) !important;
+    border-color: #BFA0F5 !important;
+    box-shadow: none !important;
+    color: #D6B4FF !important;
+}
+
+/* Green buttons and account buttons */
+.btn-success,
+a.btn-success,
+.btn-info,
+.btn-warning,
+.btn-default,
+button,
+input[type="submit"],
+input[type="button"] {
+    background: rgba(54, 24, 92, 0.75) !important;
+    background-color: rgba(54, 24, 92, 0.75) !important;
+    border: 1px solid #BFA0F5 !important;
+    color: #D6B4FF !important;
+    box-shadow: none !important;
+}
+
+/* Hover effects */
+.btn-success:hover,
+.btn-info:hover,
+.btn-warning:hover,
+.btn-default:hover {
+    background: rgba(138, 79, 255, 0.65) !important;
+    color: #F0DFFF !important;
+}
+
+/* Remove green backgrounds from nested card headers */
+.panel-success,
+.panel-success > .panel-heading,
+.panel-success > .panel-body {
+    background: rgba(54, 24, 92, 0.75) !important;
+    background-color: rgba(54, 24, 92, 0.75) !important;
+    color: #D6B4FF !important;
+    border-color: #BFA0F5 !important;
+}
