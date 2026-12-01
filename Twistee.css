@@ -581,3 +581,23 @@ a[href*="account-settings.php"] {
     color: #D6B4FF !important;
     box-shadow: none !important;
 }
+
+/* Fix grey account navigation buttons */
+a[href*="stud_requests.php"],
+a[href*="account-settings.php"] {
+    background: #36185C !important;
+    background-color: #36185C !important;
+    background-image: none !important;
+    color: #D6B4FF !important;
+    border: 1px solid #BFA0F5 !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+}
+
+/* Remove grey styling from nested elements */
+a[href*="stud_requests.php"] *,
+a[href*="account-settings.php"] * {
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #D6B4FF !important;
+}
