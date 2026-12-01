@@ -1,5 +1,5 @@
 /* =========================================
-   1. BACKGROUND & RAIN
+   1. FONTS, BACKGROUND & ANIMATED RAIN
    ========================================= */
 body {
     position: relative;
@@ -327,4 +327,22 @@ footer img[src*="human" i],
 #footer .human-made,
 footer .human-made {
     display: none !important;
+}
+
+/* =========================================
+   9. DYNASTY & BOOK CARDS (TRANSPARENT PURPLE)
+   ========================================= */
+.dynasty-box,
+.dynasty-box > div,
+.dynasty-box > a,
+.den-box,
+.den-box > div,
+.feature-box,
+.feature-box > div,
+[class*="dynasty"],
+[class*="beetle-book"] {
+    background: rgba(54, 24, 92, 0.52) !important;
+    background-color: rgba(54, 24, 92, 0.52) !important;
+    border-color: rgba(255, 133, 192, 0.55) !important;
+    color: #ff9ed0 !important;
 }
