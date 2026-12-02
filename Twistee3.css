@@ -49,7 +49,7 @@ img[src*="icon-beetle-gold"] {
   object-fit: contain;
 }
 
-/* ===== CAVES ===== */
+/* ===== LION CAVES ===== */
 a[href*="cave.php?id=351188"] img {
   content: url("https://i.ibb.co/p6HCyxJ8/IMG-7646.jpg");
   object-fit: cover;
@@ -68,17 +68,57 @@ img[src*="nestingbanner"] {
   content: url("https://i.ibb.co/5hqk940d/IMG-7681.jpg");
   object-fit: cover;
 }
-a[href*="unsorted.php?id=337106"],
-a[href*="unsorted.php?id=337106"] > * {
-  background-image: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") !important;
-  background-size: cover !important;
-  background-position: center !important;
+
+/* Unsorted banner */
+a[href*="unsorted.php?id=337106"] {
+  position: relative;
 }
-a[href*="lionoverview.php?id=337106"],
-a[href*="lionoverview.php?id=337106"] > * {
-  background-image: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") !important;
-  background-size: cover !important;
-  background-position: center !important;
+a[href*="unsorted.php?id=337106"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 66%;
+  background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat;
+  border-radius: 4px 4px 0 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Pride Overview banner */
+a[href*="lionoverview.php?id=337106"] {
+  position: relative;
+}
+a[href*="lionoverview.php?id=337106"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 66%;
+  background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat;
+  border-radius: 4px 4px 0 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ===== BEETLE DENS ===== */
+/* 6 Unsorted */
+a[href*="unsorted-beetles.php"] img {
+  content: url("https://i.ibb.co/jv923pdF/IMG-7696.jpg");
+  object-fit: cover;
+}
+/* Beetle thing */
+a[href*="mound.php?id=139680"] img {
+  content: url("https://i.ibb.co/Mkkjrzsq/IMG-7697.jpg");
+  object-fit: cover;
+}
+/* + Create Mound (best guess, may need adjusting) */
+a[href*="mound"]:not([href*="id="]) img,
+a[href*="create"][href*="mound"] img {
+  content: url("https://i.ibb.co/tMm5C2fy/IMG-7698.jpg");
+  object-fit: cover;
 }
 
 /* ===== REMOVE DEFAULT LIODEN GREY (progress bars left alone) ===== */
@@ -89,6 +129,18 @@ a[href*="lionoverview.php?id=337106"] > * {
 }
 :where(table, fieldset) {
   border-color: rgba(169, 139, 240, 0.5) !important;
+}
+
+/* ===== PURPLE PROGRESS BARS ===== */
+[class*="progress"] {
+  background: rgba(20, 8, 36, 0.75) !important;
+  border: 1px solid #a98bf0 !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+[class*="progress"] > * {
+  background: linear-gradient(90deg, #5a2fb0, #a98bf0) !important;
+  box-shadow: 0 0 8px rgba(169, 139, 240, 0.6);
 }
 
 /* ===== TEXT AND LINK COLORS ===== */
