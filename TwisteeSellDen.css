@@ -1,0 +1,79 @@
+
+/* =====================================
+   TWISTEE'S SELL DEN
+   Independent Lavender Theme
+   ===================================== */
+
+/* COLOUR PALETTE */
+:root {
+    --deep-purple: #261042;
+    --dark-violet: #36185C;
+    --lavender: #BFA0F5;
+    --lilac: #D6B4FF;
+    --pale-lavender: #E8D5FF;
+}
+
+/* MAIN PAGE */
+body {
+    background-color: #261042 !important;
+    color: #D6B4FF !important;
+    font-family: Arial, sans-serif;
+}
+
+/* LINKS */
+a, a:visited {
+    color: #D6B4FF !important;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #FFFFFF !important;
+    text-shadow: 0 0 5px #BFA0F5;
+}
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+    color: #E8D5FF !important;
+}
+
+/* TABLES */
+table {
+    border-color: #BFA0F5 !important;
+}
+
+th {
+    background-color: #36185C !important;
+    color: #E8D5FF !important;
+    border-color: #BFA0F5 !important;
+}
+
+td {
+    border-color: #BFA0F5 !important;
+    color: #D6B4FF !important;
+}
+
+/* DIVIDERS */
+hr {
+    border: 0 !important;
+    border-top: 1px solid #BFA0F5 !important;
+}
+
+/* INPUTS */
+input, select, textarea {
+    background-color: #36185C !important;
+    color: #E8D5FF !important;
+    border: 1px solid #BFA0F5 !important;
+    border-radius: 5px;
+}
+
+/* BUTTONS */
+button, .btn {
+    background-color: #36185C !important;
+    color: #E8D5FF !important;
+    border: 1px solid #BFA0F5 !important;
+    border-radius: 5px !important;
+}
+
+button:hover, .btn:hover {
+    background-color: #59358A !important;
+}
