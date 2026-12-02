@@ -722,9 +722,8 @@ footer a:has(img[src*="human" i]) {
 }
 
 
-/* Reveal the rainy background behind the main page */
-.container.main,
-.main {
+/* TEST: Remove the purple overlay from inline-background divs */
+div[style*="background"] {
     background: transparent !important;
     background-color: transparent !important;
     background-image: none !important;
