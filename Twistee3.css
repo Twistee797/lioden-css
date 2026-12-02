@@ -1,0 +1,59 @@
+/* Full page background image */
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #14081f url("https://i.ibb.co/mF1kgxmS/IMG-7650.jpg") center / cover no-repeat;
+}
+body {
+  background: transparent;
+}
+
+/* Slow rain */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  background-image:
+    repeating-linear-gradient(100deg, rgba(190,160,255,0.35) 0 1px, transparent 1px 60px),
+    repeating-linear-gradient(100deg, rgba(190,160,255,0.2) 0 1px, transparent 1px 95px);
+  background-size: 120px 220px, 190px 300px;
+  animation: rain 3s linear infinite;
+}
+@keyframes rain {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: -40px 220px, -60px 300px; }
+}
+
+/* Beetle icons */
+img[src*="icon-beetle-silver"] {
+  content: url("https://i.ibb.co/HfDxHyTb/IMG-7678.jpg");
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+img[src*="icon-beetle-gold"] {
+  content: url("https://i.ibb.co/S43fBG5w/IMG-7677.jpg");
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* Caves */
+a[href*="cave.php?id=351188"] img {
+  content: url("https://i.ibb.co/p6HCyxJ8/IMG-7646.jpg");
+  object-fit: cover;
+}
+a[href*="cave.php?id=359772"] img {
+  content: url("https://i.ibb.co/jvBWbMQQ/IMG-7648.jpg");
+  object-fit: cover;
+}
+a[href*="cave.php?id=270034"] img {
+  content: url("https://i.ibb.co/MxSm9RJc/IMG-7649.jpg");
+  object-fit: cover;
+}
+
+/* Nesting, Pride Overview, Un
