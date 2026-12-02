@@ -72,6 +72,7 @@ img[src*="nestingbanner"] {
 /* Unsorted banner */
 *:has(> a[href$="unsorted.php?id=337106"]) {
   position: relative;
+  padding-top: 83px;
 }
 *:has(> a[href$="unsorted.php?id=337106"])::before {
   content: "";
@@ -79,8 +80,10 @@ img[src*="nestingbanner"] {
   top: 0;
   left: 14%;
   right: 14%;
-  height: 62px;
+  height: 142px;
   background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat;
+  border: 1px solid rgba(169, 139, 240, 0.5);
+  border-bottom: none;
   border-radius: 4px 4px 0 0;
   z-index: 5;
   pointer-events: none;
@@ -89,6 +92,7 @@ img[src*="nestingbanner"] {
 /* Pride Overview banner */
 *:has(> a[href$="lionoverview.php?id=337106"]) {
   position: relative;
+  padding-top: 83px;
 }
 *:has(> a[href$="lionoverview.php?id=337106"])::before {
   content: "";
@@ -96,8 +100,10 @@ img[src*="nestingbanner"] {
   top: 0;
   left: 14%;
   right: 14%;
-  height: 62px;
+  height: 142px;
   background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat;
+  border: 1px solid rgba(169, 139, 240, 0.5);
+  border-bottom: none;
   border-radius: 4px 4px 0 0;
   z-index: 5;
   pointer-events: none;
