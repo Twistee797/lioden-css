@@ -63,39 +63,31 @@ a[href*="cave.php?id=270034"] img {
   object-fit: cover;
 }
 
-/* ===== NESTING, UNSORTED, PRIDE OVERVIEW (all three banners the same size) ===== */
-/* Nesting */
+/* ===== TOP BOXES: Unsorted, Nesting, Pride Overview now the same size as the cave boxes (square pictures) ===== */
 img[src*="nestingbanner"] {
   content: url("https://i.ibb.co/5hqk940d/IMG-7681.jpg");
   width: 100%;
-  height: 130px;
+  height: auto;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
 }
-
-/* Unsorted + Pride Overview: the picture sits directly above each text strip,
-   so it always matches the box width on any screen. */
-a[href$="unsorted.php?id=337106"],
-a[href$="lionoverview.php?id=337106"] {
-  position: relative;
-  margin-top: 72px;
+*:has(> a[href$="unsorted.php?id=337106"]) > :not(a) {
+  content: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg");
+  background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat !important;
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover;
 }
-a[href$="unsorted.php?id=337106"]::before,
-a[href$="lionoverview.php?id=337106"]::before {
-  content: "";
-  position: absolute;
-  left: -1px;
-  right: -1px;
-  bottom: 100%;
-  height: 134px;
-  border-radius: 4px 4px 0 0;
-  z-index: 5;
-  pointer-events: none;
-}
-a[href$="unsorted.php?id=337106"]::before {
-  background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat;
-}
-a[href$="lionoverview.php?id=337106"]::before {
-  background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat;
+*:has(> a[href$="lionoverview.php?id=337106"]) > :not(a) {
+  content: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg");
+  background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat !important;
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover;
 }
 
 /* ===== BEETLE DENS ===== */
