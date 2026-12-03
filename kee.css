@@ -24,13 +24,13 @@ body {
 /* ===== BEETLE ICONS (SB and GB) ===== */
 /* EDIT ME: swap each image link for a pink version */
 img[src*="icon-beetle-silver"] {
-  content: url("https://i.ibb.co/fdmPs3c6/IMG-7784.jpg");
+  content: url("https://i.ibb.co/d4TgzH5R/IMG-4185.jpg");
   width: 20px;
   height: 20px;
   object-fit: contain;
 }
 img[src*="icon-beetle-gold"] {
-  content: url("https://i.ibb.co/CFcsmyr/IMG-7786.jpg");
+  content: url("https://i.ibb.co/Mkx17c4H/IMG-4184.jpg");
   width: 20px;
   height: 20px;
   object-fit: contain;
