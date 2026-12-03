@@ -63,87 +63,39 @@ a[href*="cave.php?id=270034"] img {
   object-fit: cover;
 }
 
-/* ===== NESTING, UNSORTED, PRIDE OVERVIEW ===== */
+/* ===== NESTING, UNSORTED, PRIDE OVERVIEW (all three banners the same size) ===== */
+/* Nesting */
 img[src*="nestingbanner"] {
   content: url("https://i.ibb.co/5hqk940d/IMG-7681.jpg");
+  width: 100%;
+  height: 130px;
   object-fit: cover;
 }
 
-/* Unsorted + Pride Overview banners.
-   Big centred version for iPad/tablet/phone, normal-size version for PC. */
-@media (max-width: 1024px) {
-  *:has(> a[href$="unsorted.php?id=337106"]) {
-    position: relative;
-    padding-top: 83px;
-    transform: translateY(56px);
-  }
-  *:has(> a[href$="unsorted.php?id=337106"])::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 14%;
-    right: 14%;
-    height: 144px;
-    background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat;
-    border: 1px solid rgba(169, 139, 240, 0.5);
-    border-bottom: none;
-    border-radius: 4px 4px 0 0;
-    z-index: 5;
-    pointer-events: none;
-  }
-  *:has(> a[href$="lionoverview.php?id=337106"]) {
-    position: relative;
-    padding-top: 83px;
-    transform: translateY(56px);
-  }
-  *:has(> a[href$="lionoverview.php?id=337106"])::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 14%;
-    right: 14%;
-    height: 144px;
-    background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat;
-    border: 1px solid rgba(169, 139, 240, 0.5);
-    border-bottom: none;
-    border-radius: 4px 4px 0 0;
-    z-index: 5;
-    pointer-events: none;
-  }
+/* Unsorted + Pride Overview: the picture sits directly above each text strip,
+   so it always matches the box width on any screen. */
+a[href$="unsorted.php?id=337106"],
+a[href$="lionoverview.php?id=337106"] {
+  position: relative;
+  margin-top: 72px;
 }
-@media (min-width: 1025px) {
-  *:has(> a[href$="unsorted.php?id=337106"]) {
-    position: relative;
-  }
-  *:has(> a[href$="unsorted.php?id=337106"])::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 50%;
-    width: 250px;
-    margin-left: -125px;
-    height: 60px;
-    background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat;
-    border-radius: 4px 4px 0 0;
-    z-index: 5;
-    pointer-events: none;
-  }
-  *:has(> a[href$="lionoverview.php?id=337106"]) {
-    position: relative;
-  }
-  *:has(> a[href$="lionoverview.php?id=337106"])::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 50%;
-    width: 250px;
-    margin-left: -125px;
-    height: 60px;
-    background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat;
-    border-radius: 4px 4px 0 0;
-    z-index: 5;
-    pointer-events: none;
-  }
+a[href$="unsorted.php?id=337106"]::before,
+a[href$="lionoverview.php?id=337106"]::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: 100%;
+  height: 134px;
+  border-radius: 4px 4px 0 0;
+  z-index: 5;
+  pointer-events: none;
+}
+a[href$="unsorted.php?id=337106"]::before {
+  background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat;
+}
+a[href$="lionoverview.php?id=337106"]::before {
+  background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat;
 }
 
 /* ===== BEETLE DENS ===== */
