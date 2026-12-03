@@ -267,3 +267,4 @@ body::after {
   text-shadow: 0 0 8px rgba(240, 139, 190, 0.7);
   border-bottom: 1px solid transparent;
   border-image: linear-gradient(90deg, transparent, #f08bbe, transparent) 1;
+  }
