@@ -49,90 +49,59 @@ img[src*="icon-beetle-gold"] {
   object-fit: contain;
 }
 
-/* ===== LION CAVES ===== */
+/* ===== ALL SIX DEN BOXES: same square size ===== */
+/* (Image names come from Lioden's own CSS guide, so these work on any screen.) */
+img[src*="unsortedlionsbanner"],
+img[src*="nestingbanner"],
+img[src*="overviewbanner"],
+a[href*="cave.php?id=351188"] img,
+a[href*="cave.php?id=359772"] img,
+a[href*="cave.php?id=270034"] img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+}
+
+/* Unsorted, Nesting, Pride Overview */
+img[src*="unsortedlionsbanner"] {
+  content: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") !important;
+}
+img[src*="nestingbanner"] {
+  content: url("https://i.ibb.co/5hqk940d/IMG-7681.jpg") !important;
+}
+img[src*="overviewbanner"] {
+  content: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") !important;
+}
+
+/* Caves */
 a[href*="cave.php?id=351188"] img {
-  content: url("https://i.ibb.co/p6HCyxJ8/IMG-7646.jpg");
-  object-fit: cover;
+  content: url("https://i.ibb.co/p6HCyxJ8/IMG-7646.jpg") !important;
 }
 a[href*="cave.php?id=359772"] img {
-  content: url("https://i.ibb.co/jvBWbMQQ/IMG-7648.jpg");
-  object-fit: cover;
+  content: url("https://i.ibb.co/jvBWbMQQ/IMG-7648.jpg") !important;
 }
 a[href*="cave.php?id=270034"] img {
-  content: url("https://i.ibb.co/MxSm9RJc/IMG-7649.jpg");
-  object-fit: cover;
+  content: url("https://i.ibb.co/MxSm9RJc/IMG-7649.jpg") !important;
 }
 
-/* ===== TOP BOXES: Unsorted, Nesting, Pride Overview = same square size as the cave boxes ===== */
-img[src*="nestingbanner"] {
-  content: url("https://i.ibb.co/5hqk940d/IMG-7681.jpg");
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-}
-
-/* Unsorted */
-*:has(> a[href$="unsorted.php?id=337106"])::before {
-  content: "";
-  display: block;
-  position: relative;
-  z-index: 5;
-  box-sizing: border-box;
-  width: calc(100% - 30px);
-  margin: 0 auto -60px;
-  aspect-ratio: 1 / 1;
-  background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat;
-  border: 1px solid rgba(150, 170, 155, 0.7);
-  border-bottom: none;
-  border-radius: 4px 4px 0 0;
-  pointer-events: none;
-}
-
-/* Pride Overview */
-*:has(> a[href$="lionoverview.php?id=337106"])::before {
-  content: "";
-  display: block;
-  position: relative;
-  z-index: 5;
-  box-sizing: border-box;
-  width: calc(100% - 30px);
-  margin: 0 auto -60px;
-  aspect-ratio: 1 / 1;
-  background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat;
-  border: 1px solid rgba(150, 170, 155, 0.7);
-  border-bottom: none;
-  border-radius: 4px 4px 0 0;
-  pointer-events: none;
-}
-
-/* narrower screens (tablet portrait / phone) */
-@media (max-width: 1024px) {
-  *:has(> a[href$="unsorted.php?id=337106"])::before {
-    width: 72%;
-  }
-  *:has(> a[href$="lionoverview.php?id=337106"])::before {
-    width: 72%;
-  }
-}
-
-/* ===== BEETLE DENS ===== */
-a[href*="unsorted-beetles.php"] img,
-a[href*="mound.php?id=139680"] img,
-a[href*="mound"]:not([href*="id="]) img {
+/* ===== BEETLE DENS (all three the same size) ===== */
+img[src$="beetleunsorted.png"],
+img[src$="beetlemound.png"],
+img[src$="addbeetlemound.png"] {
   width: 127px !important;
   height: 78px !important;
   max-width: 100%;
-  object-fit: cover;
+  object-fit: cover !important;
 }
-a[href*="unsorted-beetles.php"] img {
-  content: url("https://i.ibb.co/jv923pdF/IMG-7696.jpg");
+img[src$="beetleunsorted.png"] {
+  content: url("https://i.ibb.co/jv923pdF/IMG-7696.jpg") !important;
 }
-a[href*="mound.php?id=139680"] img {
-  content: url("https://i.ibb.co/Mkkjrzsq/IMG-7697.jpg");
+img[src$="beetlemound.png"] {
+  content: url("https://i.ibb.co/Mkkjrzsq/IMG-7697.jpg") !important;
 }
-a[href*="mound"]:not([href*="id="]) img {
-  content: url("https://i.ibb.co/tMm5C2fy/IMG-7698.jpg");
+img[src$="addbeetlemound.png"] {
+  content: url("https://i.ibb.co/tMm5C2fy/IMG-7698.jpg") !important;
 }
 
 /* ===== REMOVE DEFAULT LIODEN GREY (progress bars left alone) ===== */
