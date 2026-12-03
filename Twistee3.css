@@ -63,7 +63,7 @@ a[href*="cave.php?id=270034"] img {
   object-fit: cover;
 }
 
-/* ===== TOP BOXES: Unsorted, Nesting, Pride Overview now the same size as the cave boxes (square pictures) ===== */
+/* ===== TOP BOXES: Unsorted, Nesting, Pride Overview = same square size as the cave boxes ===== */
 img[src*="nestingbanner"] {
   content: url("https://i.ibb.co/5hqk940d/IMG-7681.jpg");
   width: 100%;
@@ -71,23 +71,49 @@ img[src*="nestingbanner"] {
   aspect-ratio: 1 / 1;
   object-fit: cover;
 }
-*:has(> a[href$="unsorted.php?id=337106"]) > :not(a) {
-  content: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg");
-  background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat !important;
+
+/* Unsorted */
+*:has(> a[href$="unsorted.php?id=337106"])::before {
+  content: "";
   display: block;
-  width: 100% !important;
-  height: auto !important;
-  aspect-ratio: 1 / 1 !important;
-  object-fit: cover;
+  position: relative;
+  z-index: 5;
+  box-sizing: border-box;
+  width: calc(100% - 30px);
+  margin: 0 auto -60px;
+  aspect-ratio: 1 / 1;
+  background: url("https://i.ibb.co/S7BFc38w/IMG-7682.jpg") center / cover no-repeat;
+  border: 1px solid rgba(150, 170, 155, 0.7);
+  border-bottom: none;
+  border-radius: 4px 4px 0 0;
+  pointer-events: none;
 }
-*:has(> a[href$="lionoverview.php?id=337106"]) > :not(a) {
-  content: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg");
-  background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat !important;
+
+/* Pride Overview */
+*:has(> a[href$="lionoverview.php?id=337106"])::before {
+  content: "";
   display: block;
-  width: 100% !important;
-  height: auto !important;
-  aspect-ratio: 1 / 1 !important;
-  object-fit: cover;
+  position: relative;
+  z-index: 5;
+  box-sizing: border-box;
+  width: calc(100% - 30px);
+  margin: 0 auto -60px;
+  aspect-ratio: 1 / 1;
+  background: url("https://i.ibb.co/s9zCbkPz/IMG-7680.jpg") center / cover no-repeat;
+  border: 1px solid rgba(150, 170, 155, 0.7);
+  border-bottom: none;
+  border-radius: 4px 4px 0 0;
+  pointer-events: none;
+}
+
+/* narrower screens (tablet portrait / phone) */
+@media (max-width: 1024px) {
+  *:has(> a[href$="unsorted.php?id=337106"])::before {
+    width: 72%;
+  }
+  *:has(> a[href$="lionoverview.php?id=337106"])::before {
+    width: 72%;
+  }
 }
 
 /* ===== BEETLE DENS ===== */
