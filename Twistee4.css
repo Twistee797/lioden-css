@@ -120,19 +120,7 @@ a, a * {
 }
 
 /* ===== CAVE BANNERS AND IMAGES ===== */
-/* Uses the same images as your den. To change one, replace the link in its block. */
-a[href*="cave.php?id=351188"] img {
-  content: url("https://i.ibb.co/p6HCyxJ8/IMG-7646.jpg");
-  object-fit: cover;
-}
-a[href*="cave.php?id=359772"] img {
-  content: url("https://i.ibb.co/jvBWbMQQ/IMG-7648.jpg");
-  object-fit: cover;
-}
-a[href*="cave.php?id=270034"] img {
-  content: url("https://i.ibb.co/MxSm9RJc/IMG-7649.jpg");
-  object-fit: cover;
-}
+/* Cave image swaps removed. Default cave art shows. */
 
 /* Optional banner above a section, same trick as the den banners.
    EDIT ME: change the href to a link on your cave page and add an image.
