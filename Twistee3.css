@@ -233,30 +233,32 @@ body::after {
 }
 
 /* ===== DROPDOWN BOX ===== */
-details.mybox {
-  align-self: flex-start; /* opening it won't stretch the box next to it */
-}
-details.mybox > summary {
+.mybox > input[type="checkbox"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  margin: 0;
+  opacity: 0;
   cursor: pointer;
-  list-style: none;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.25em;
-  letter-spacing: 2px;
-  color: #d8c5ff !important;
-  text-shadow: 0 0 8px rgba(169, 139, 240, 0.7);
+  z-index: 3;
 }
-details.mybox > summary::-webkit-details-marker {
-  display: none;
-}
-details.mybox > summary::after {
+.mybox > input[type="checkbox"] ~ h3::after {
   content: " ▾";
 }
-details.mybox[open] > summary::after {
+.mybox > input[type="checkbox"]:checked ~ h3::after {
   content: " ▴";
 }
-details.mybox[open] > summary {
-  margin-bottom: 14px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid transparent;
-  border-image: linear-gradient(90deg, transparent, #a98bf0, transparent) 1;
+.mybox > input[type="checkbox"]:not(:checked) ~ div {
+  display: none;
+}
+.mybox > input[type="checkbox"]:not(:checked) ~ h3 {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.mybox > input[type="checkbox"] ~ div img {
+  max-width: 100%;
+  height: auto;
 }
