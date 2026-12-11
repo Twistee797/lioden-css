@@ -231,3 +231,32 @@ body::after {
   border-bottom: 1px solid transparent;
   border-image: linear-gradient(90deg, transparent, #a98bf0, transparent) 1;
 }
+
+/* ===== DROPDOWN BOX ===== */
+details.mybox {
+  align-self: flex-start; /* opening it won't stretch the box next to it */
+}
+details.mybox > summary {
+  cursor: pointer;
+  list-style: none;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25em;
+  letter-spacing: 2px;
+  color: #d8c5ff !important;
+  text-shadow: 0 0 8px rgba(169, 139, 240, 0.7);
+}
+details.mybox > summary::-webkit-details-marker {
+  display: none;
+}
+details.mybox > summary::after {
+  content: " ▾";
+}
+details.mybox[open] > summary::after {
+  content: " ▴";
+}
+details.mybox[open] > summary {
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, transparent, #a98bf0, transparent) 1;
+}
